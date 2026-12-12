@@ -1,0 +1,9 @@
+# Original platform excerpts; not a complete deployment
+numpy
+pandas
+scikit-learn
+SQLAlchemy
+psycopg2-binary
+scapy
+joblib
+# Optional TensorFlow/Keras autoencoder (install separately if needed)

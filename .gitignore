@@ -1,0 +1,15 @@
+# Local credentials, restricted data and generated artifacts
+.env
+.env.*
+*.csv
+!attack_interval_results.csv
+*.pcap
+*.pcapng
+*.db
+*.sqlite*
+*.pt
+*.keras
+*.pkl
+__pycache__/
+.venv/
+venv/

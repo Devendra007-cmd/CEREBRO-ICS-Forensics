@@ -1,0 +1,5 @@
+# Standalone research evaluation
+numpy
+pandas
+scikit-learn
+torch==2.10.0
